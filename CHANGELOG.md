@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Questify's project card now mentions its iPhone and Android apps and links to the App Store and Google Play listings.
+
 ## 1.4.0 - 2026-10-15
 
 - Updated project card statuses: Questify is now `Live`; EdgeLedger and Dink are now `Demo` (new status).

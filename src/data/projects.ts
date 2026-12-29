@@ -8,6 +8,8 @@ export interface Project {
   category: Exclude<ProjectCategory, "all">;
   tech: string[];
   links: {
+    appStore?: string;
+    googlePlay?: string;
     itch?: string;
     live?: string;
     podcast?: string;
@@ -58,11 +60,13 @@ export const projects: Project[] = [
     name: "Questify",
     tagline: "Turn content into quests.",
     description:
-      "A platform that gamifies learning through quests and challenges. Built from co-founder to solo maintainer — it's had a journey and keeps going.",
+      "A platform that gamifies learning through quests and challenges. Built from co-founder to solo maintainer — it's had a journey and keeps going. Now on iPhone and Android, too.",
     category: "apps",
     tech: ["Nuxt 4", "TypeScript", "Prisma", "Fly.io", "PostgreSQL"],
     links: {
       live: "https://questify.co",
+      appStore: "https://apps.apple.com/us/app/id6836500122",
+      googlePlay: "https://play.google.com/store/apps/details?id=co.questify.app",
     },
     status: "live",
     featured: true,
