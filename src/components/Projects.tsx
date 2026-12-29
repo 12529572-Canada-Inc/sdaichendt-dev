@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { ExternalLink, Gamepad2, Podcast, ShoppingBag } from "lucide-react";
+import { ExternalLink, Gamepad2, Play, Podcast, ShoppingBag, Smartphone } from "lucide-react";
 import {
   sortedProjects,
   categories,
@@ -102,9 +102,11 @@ export default function Projects() {
 
               {(project.links.itch ||
                 project.links.live ||
+                project.links.appStore ||
+                project.links.googlePlay ||
                 project.links.podcast ||
                 project.links.store) && (
-                <div className="flex items-center gap-3 pt-1">
+                <div className="flex flex-wrap items-center gap-x-3 gap-y-2 pt-1">
                   {project.links.itch && (
                     <a
                       href={project.links.itch}
@@ -125,6 +127,28 @@ export default function Projects() {
                     >
                       <ExternalLink size={14} />
                       Visit
+                    </a>
+                  )}
+                  {project.links.appStore && (
+                    <a
+                      href={project.links.appStore}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center gap-1.5 text-sm text-cyan-400 hover:text-cyan-300 transition-colors"
+                    >
+                      <Smartphone size={14} />
+                      App Store
+                    </a>
+                  )}
+                  {project.links.googlePlay && (
+                    <a
+                      href={project.links.googlePlay}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center gap-1.5 text-sm text-cyan-400 hover:text-cyan-300 transition-colors"
+                    >
+                      <Play size={14} />
+                      Google Play
                     </a>
                   )}
                   {project.links.podcast && (
