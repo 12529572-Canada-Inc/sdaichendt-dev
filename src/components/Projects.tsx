@@ -167,7 +167,7 @@ export default function Projects() {
                       href={project.links.store}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex items-center gap-1.5 text-sm text-gray-400 hover:text-white transition-colors"
+                      className="flex items-center gap-1.5 text-sm text-cyan-400 hover:text-cyan-300 transition-colors"
                     >
                       <ShoppingBag size={14} />
                       Shop
