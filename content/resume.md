@@ -15,10 +15,10 @@ Full-stack engineer with 12+ years of experience building enterprise-grade web a
 | Category | Technologies |
 |---|---|
 | **Languages** | TypeScript · JavaScript · Ruby · C# · Python · Java · Swift · Objective-C · C++ |
-| **Front-End** | React · React Native · Vue.js · Nuxt · Angular (1/2) · HTML5 · CSS3 |
+| **Front-End** | React · Next.js · React Native · Vue.js · Nuxt · Angular (1/2) · HTML5 · CSS3 |
 | **Back-End / Frameworks** | Node.js · Express · Ruby on Rails · ASP.NET / Dotnet · Django |
 | **Databases** | PostgreSQL · MySQL · MongoDB · DB2 · Prisma (ORM) |
-| **Cloud / BaaS** | Firebase · Parse · Fly.io · Vercel · Upstash · Neon |
+| **Cloud / BaaS** | Supabase · Firebase · Parse · Fly.io · Vercel · Upstash · Neon |
 | **DevOps & Tooling** | GitHub Actions · CI/CD Pipelines · Git · VSCode · Xcode · IntelliJ · PlatformIO · Arduino IDE |
 | **AI & Agentic Tools** | OpenAI Codex · Claude (Anthropic) · OpenClaw · LLM Integration · Prompt Engineering |
 | **Methodologies** | Agile · Scrum · Full SDLC · REST APIs · Code Review |
