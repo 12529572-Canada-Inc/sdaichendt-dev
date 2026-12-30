@@ -58,14 +58,14 @@ export const projects: Project[] = [
   {
     slug: "questify",
     name: "Questify",
-    tagline: "Turn content into quests.",
+    tagline: "Turn your goals into adventures.",
     description:
-      "A platform that gamifies learning through quests and challenges. Built from co-founder to solo maintainer — it's had a journey and keeps going. Now on iPhone and Android, too.",
+      "A goal planner that turns what you want to do into a quest, with clear steps, deadlines, an AI coach, and friends along for the ride if you want them. I've gone from co-founder to solo maintainer. It's on the web, iPhone and Android.",
     category: "apps",
-    tech: ["Nuxt 4", "TypeScript", "Prisma", "Fly.io", "PostgreSQL"],
+    tech: ["Next.js", "React Native", "TypeScript", "Supabase", "PostgreSQL", "Fly.io"],
     links: {
-      live: "https://questify.co",
-      appStore: "https://apps.apple.com/us/app/id6836500122",
+      live: "https://www.questify.co",
+      appStore: "https://apps.apple.com/app/id6836500122",
       googlePlay: "https://play.google.com/store/apps/details?id=co.questify.app",
     },
     status: "live",
