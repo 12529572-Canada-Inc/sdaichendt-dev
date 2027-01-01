@@ -14,6 +14,8 @@ export interface Project {
     live?: string;
     podcast?: string;
     store?: string;
+    /** Path of a page on this site where the work can be watched. */
+    watch?: string;
   };
   status: ProjectStatus;
   featured?: boolean;
@@ -192,10 +194,12 @@ export const projects: Project[] = [
     name: "Player Piano",
     tagline: "Vonnegut for the algorithm age.",
     description:
-      "An animated adaptation of Kurt Vonnegut's *Player Piano* — darkly funny shorts about automation, dignity, and what happens when the machines get really good. BoJack meets Black Mirror.",
+      "An animated adaptation of Kurt Vonnegut's Player Piano — darkly funny shorts about automation, dignity, and what happens when the machines get really good. BoJack meets Black Mirror.",
     category: "creative",
     tech: ["Writing", "Storyboarding", "Animation"],
-    links: {},
+    links: {
+      watch: "/player-piano",
+    },
     status: "in-progress",
     featured: true,
   },

@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Added a `/player-piano` page with the captioned first cut of “The Review”, stills and the status of all five shorts, and linked it from the Player Piano project card.
 - Questify's project card now mentions its iPhone and Android apps and links to the App Store and Google Play listings.
 - Rewrote Questify's project card: new tagline, description and tech tags. Its **Visit** link now goes to `https://www.questify.co`, and its App Store link no longer names a country.
 - The **Shop** link on 3D Print Boutique's project card now matches the colour of the other card links.

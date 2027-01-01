@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import { ExternalLink, Gamepad2, Play, Podcast, ShoppingBag, Smartphone } from "lucide-react";
 import {
   sortedProjects,
@@ -105,7 +106,8 @@ export default function Projects() {
                 project.links.appStore ||
                 project.links.googlePlay ||
                 project.links.podcast ||
-                project.links.store) && (
+                project.links.store ||
+                project.links.watch) && (
                 <div className="flex flex-wrap items-center gap-x-3 gap-y-2 pt-1">
                   {project.links.itch && (
                     <a
@@ -172,6 +174,15 @@ export default function Projects() {
                       <ShoppingBag size={14} />
                       Shop
                     </a>
+                  )}
+                  {project.links.watch && (
+                    <Link
+                      href={project.links.watch}
+                      className="flex items-center gap-1.5 text-sm text-cyan-400 hover:text-cyan-300 transition-colors"
+                    >
+                      <Play size={14} />
+                      Watch the first cut
+                    </Link>
                   )}
                 </div>
               )}
